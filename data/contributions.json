@@ -1,8 +1,8 @@
 {
  "user": "JeanxPereira",
- "total": 2140,
- "active_days": 142,
- "current_streak": 1,
+ "total": 2141,
+ "active_days": 143,
+ "current_streak": 0,
  "longest_streak": 37,
  "best_day": {
   "date": "2026-10-31",
@@ -21,7 +21,7 @@
   "2026-09": 463,
   "2026-10": 623,
   "2026-11": 63,
-  "2026-12": 7
+  "2026-12": 8
  },
  "days": [
   {
@@ -1861,6 +1861,16 @@
   },
   {
    "date": "2026-12-09",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-10",
+   "level": 0,
+   "count": 0
+  },
+  {
+   "date": "2026-12-11",
    "level": 0,
    "count": 0
   }
